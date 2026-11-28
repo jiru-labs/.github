@@ -1,61 +1,48 @@
 ## Jiru Labs
 
-Local-first tools for people who run AI agents on their own terms.
+Local-first tools for people who run AI on their own terms.
 
-Everything here is MIT, runs on your machine, and talks to no server of ours — no backend,
-no account, no telemetry, in any of it.
+Every project here is MIT and talks to no server of ours: no backend, no account, no telemetry, in any of it.
 
 ---
 
-### [mcp-config-audit](https://github.com/jiru-labs/mcp-config-audit) &nbsp;[![PyPI](https://img.shields.io/pypi/v/mcp-config-audit?color=3775A9&logo=pypi&logoColor=white&label=pypi)](https://pypi.org/project/mcp-config-audit/)
+### [proofkey](https://github.com/jiru-labs/proofkey)
 
-Security scanner for local MCP (Model Context Protocol) configurations — Claude Desktop,
-Claude Code, Cursor, VS Code, Windsurf. It reports what the configuration file itself gives
-away: credentials written into it in plain text, servers reached in the clear, launch commands
-that download and run remote code or resolve a package name anyone could claim, and servers
-handed a whole filesystem or an unrestricted shell.
+*TypeScript · MIT*
 
-It reads the configuration, not the servers. Read-only, no network call while scanning, and it
-never logs a credential value — only that one exists, and where.
+Grammarly-style checking and rewriting on any website, from Chrome. It uses your own API key or, with no key, a model on your computer: the one Chrome ships, or one ProofKey runs inside the browser. No backend, no account, no telemetry. Tested with Gemini, xAI, OpenRouter, OpenCode Go, llama.cpp and Ollama.
 
-```bash
-pipx install mcp-config-audit
-```
+[More about ProofKey](https://jirulabs.com/en/proofkey/) · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · [Source](https://github.com/jiru-labs/proofkey)
 
-> **PyPI is the only registry this project is published to.** Every release is built from a
-> tagged commit in this organization and pushed over a trusted publisher; there is no release
-> path that does not pass through the repo. A package of this name on any other registry is
-> not ours.
+### [llm-usage-overlay](https://github.com/jiru-labs/llm-usage-overlay)
 
-### [proofkey](https://github.com/jiru-labs/proofkey) &nbsp;[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/loibjoemoahkajjnfioajcibcamhdafc?color=4285F4&logo=googlechrome&logoColor=white&label=chrome%20web%20store)](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc)
+*Rust · Tauri 2 · MIT · Windows*
 
-A Grammarly-style writing assistant for Chrome that talks to **your** LLM, with **your** API key,
-or needs no key at all: in Google Chrome it starts on the model Chrome keeps on your computer,
-and in Brave it can run a model inside the browser instead. Inline underlines, a suggestion card
-and quick rewrite actions — the interaction model kept, the engine swapped for one you control.
-On either of those, or pointed at a local server, nothing you check leaves the machine.
+Know how much AI you’ve used without handing your data to anyone. A small always-on-top Windows overlay with your Claude Pro/Max, ChatGPT Plus/Pro (Codex) and OpenCode Go/Zen limits, and your Anthropic and OpenAI API spend (with an admin key). It projects where you’ll land at this pace and warns you at 80 and 95 %. You sign in inside the app’s own browser profile: it never reads your cookies or impersonates official clients. No server, no telemetry.
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc)** · [build from source](https://github.com/jiru-labs/proofkey#install-from-source)
+> The installer is not code-signed, so Windows SmartScreen warns the first time (More info → Run anyway). Every release is built by GitHub Actions from the tagged source; check it against SHA256SUMS.txt or the build attestation.
 
-### [epub2audiobook](https://github.com/jiru-labs/epub2audiobook)
+[Download for Windows](https://github.com/jiru-labs/llm-usage-overlay/releases/latest) · [Source](https://github.com/jiru-labs/llm-usage-overlay)
 
-Turns an epub into a chaptered audiobook. Gemini TTS does the narration; voice conversion against
-a single reference clip then anchors the timbre, so the voice stops changing every time the model
-starts a new generation. Resumable, and it shows the cost before it spends anything.
+### [trazos](https://github.com/jiru-labs/trazos)
 
-The code is the small part. **[FINDINGS.md](https://github.com/jiru-labs/epub2audiobook/blob/main/FINDINGS.md)**
-is the research behind it: engine defects measured in semitones and hertz, the blind listening
-rounds, and the fixes that improved the numbers while sounding worse.
+*Python · MIT*
+
+A lifelong archive for someone’s drawings. Photograph their work year by year and trazos turns it into a quiet website: a timeline with the age each piece was made at, tags, favourites and its story. Anonymous and kept away from search engines and AI crawlers by default, no scripts or trackers on the public side, and an admin to edit it from the browser, with no server.
+
+[See the demo](https://jirulabs.com/trazos/) · [Source](https://github.com/jiru-labs/trazos)
+
+### Archived
+
+- [mcp-config-audit](https://github.com/jiru-labs/mcp-config-audit) — Audits MCP configuration files for hardcoded keys, plaintext transports, `curl | sh` launch commands and over-broad permissions.
+- [epub2audiobook](https://github.com/jiru-labs/epub2audiobook) — Turns an epub into a chaptered audiobook.
 
 ---
 
 ### How this is built
 
-- Every GitHub Action is pinned to a **commit SHA**, with Dependabot raising the bumps as
-  reviewable PRs — pinned, but not frozen.
-- Releases publish over **OIDC trusted publishing**. There is no long-lived registry token
-  to leak.
-- Secret scanning with **push protection**, private vulnerability reporting, signed commits,
-  and 2FA required across the organization.
+- Two-factor authentication is required for every member of the organization.
+- ProofKey and trazos take security reports privately, through GitHub's private vulnerability reporting, not in a public issue.
+- ProofKey and trazos refuse a push that contains a secret (GitHub secret scanning with push protection).
 
-[jirulabs.com](https://jirulabs.com) · [info@jirulabs.com](mailto:info@jirulabs.com)
+[jirulabs.com](https://jirulabs.com/en/) · [info@jirulabs.com](mailto:info@jirulabs.com)
