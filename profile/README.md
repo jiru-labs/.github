@@ -2,7 +2,7 @@
 
 Local-first tools for people who run AI on their own terms.
 
-Every project here is MIT and talks to no server of ours: no backend, no account, no telemetry, in any of it.
+Every project here is MIT, and every one we still maintain talks to no server of ours: no backend, no account, no telemetry.
 
 ---
 
