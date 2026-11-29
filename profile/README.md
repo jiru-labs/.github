@@ -18,7 +18,7 @@ Grammarly-style checking and rewriting on any website, from Chrome. It uses your
 
 *Rust · Tauri 2 · MIT · Windows*
 
-Know how much AI you’ve used without handing your data to anyone. A small always-on-top Windows overlay with your Claude Pro/Max, ChatGPT Plus/Pro (Codex) and OpenCode Go/Zen limits, and your Anthropic and OpenAI API spend (with an admin key). It projects where you’ll land at this pace and warns you at 80 and 95 %. You sign in inside the app’s own browser profile: it never reads your cookies or impersonates official clients. No server, no telemetry.
+Know how much AI you’ve used without handing your data to anyone. A small always-on-top Windows overlay with your Claude Pro/Max, ChatGPT Plus/Pro (Codex), OpenCode Go/Zen, Antigravity and Gemini app limits, and your Anthropic and OpenAI API spend (with an admin key). It projects where you’ll land at this pace and warns you at 80 and 95 %. You sign in inside the app’s own browser profile: it never reads your cookies or impersonates official clients. No server, no telemetry.
 
 > The installer is not code-signed, so Windows SmartScreen warns the first time (More info → Run anyway). Every release is built by GitHub Actions from the tagged source; check it against SHA256SUMS.txt or the build attestation.
 
