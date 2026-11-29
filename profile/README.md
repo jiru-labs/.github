@@ -34,6 +34,7 @@ A lifelong archive for someone’s drawings. Photograph their work year by year 
 
 ### Archived
 
+- [estimo](https://github.com/jiru-labs/estimo) — «¿Es timo?» («Is it a scam?») took a rental listing and the chat with the «landlord» and returned a scam-risk report: a green, amber or red light and the reason for each signal, without calling anyone a scammer.
 - [mcp-config-audit](https://github.com/jiru-labs/mcp-config-audit) — Audits MCP configuration files for hardcoded keys, plaintext transports, `curl | sh` launch commands and over-broad permissions.
 - [epub2audiobook](https://github.com/jiru-labs/epub2audiobook) — Turns an epub into a chaptered audiobook.
 
