@@ -10,7 +10,7 @@ Every project here is MIT, and every one we still maintain talks to no server of
 
 *TypeScript · MIT*
 
-Grammarly-style checking and rewriting on any website, from Chrome. It uses your own API key or, with no key, a model on your computer: the one Chrome ships, or one ProofKey runs inside the browser. No backend, no account, no telemetry. Tested with Gemini, xAI, OpenRouter, OpenCode Go, llama.cpp and Ollama.
+Grammarly-style checking, rewriting and translation on any website, from Chrome. It uses your own API key or, with no key, a model on your computer: the one Chrome ships, or one ProofKey runs inside the browser. No backend, no account, no telemetry. Tested with Gemini, xAI, OpenRouter, OpenCode Go, llama.cpp and Ollama.
 
 [More about ProofKey](https://jirulabs.com/en/proofkey/) · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · [Source](https://github.com/jiru-labs/proofkey)
 
