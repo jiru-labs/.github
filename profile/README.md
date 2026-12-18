@@ -10,9 +10,9 @@ Every project here is MIT, and every one we still maintain talks to no server of
 
 *TypeScript · MIT*
 
-Grammarly-style checking, rewriting and translation on any website, from Chrome. It uses your own API key or, with no key, a model on your computer: the one Chrome ships, or one ProofKey runs inside the browser. No backend, no account, no telemetry. Tested with Gemini, xAI, OpenRouter, OpenCode Go, llama.cpp and Ollama.
+Grammarly-style checking, rewriting and translation on any website, from Chrome and Edge. It uses your own API key or, with no key, a model on your computer: the one Chrome ships, or one ProofKey runs inside the browser. No backend, no account, no telemetry. Tested with Gemini, xAI, OpenRouter, OpenCode Go, llama.cpp and Ollama.
 
-[More about ProofKey](https://jirulabs.com/en/proofkey/) · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · [Source](https://github.com/jiru-labs/proofkey)
+[More about ProofKey](https://jirulabs.com/en/proofkey/) · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · [Get it for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema) · [Source](https://github.com/jiru-labs/proofkey)
 
 ### [llm-usage-overlay](https://github.com/jiru-labs/llm-usage-overlay)
 
@@ -43,7 +43,7 @@ A lifelong archive for someone’s drawings. Photograph their work year by year 
 ### How this is built
 
 - Two-factor authentication is required for every member of the organization.
-- ProofKey and trazos take security reports privately, through GitHub's private vulnerability reporting, not in a public issue.
-- ProofKey and trazos refuse a push that contains a secret (GitHub secret scanning with push protection).
+- ProofKey, llm-usage-overlay and trazos take security reports privately, through GitHub's private vulnerability reporting, not in a public issue.
+- ProofKey, llm-usage-overlay and trazos refuse a push that contains a secret (GitHub secret scanning with push protection).
 
 [jirulabs.com](https://jirulabs.com/en/) · [info@jirulabs.com](mailto:info@jirulabs.com)
